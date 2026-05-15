@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E91E63;
+  --color-accent-dark: #C2185B;
+  --color-muted: #737373;
+  --color-border: #E5E5E5;
+  --color-surface: #F5F5F5;
+  --color-background: #FAFAFA;
+  --color-foreground: #0A0A0A;
+}
+
+@theme inline {
+  --font-fraunces: var(--font-fraunces-var);
+  --font-inter: var(--font-inter-var);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAFAFA;
+  color: #0A0A0A;
+  font-family: var(--font-inter-var), Inter, sans-serif;
+}
